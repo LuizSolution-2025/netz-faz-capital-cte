@@ -1,0 +1,15 @@
+# Credenciais — nunca subir para o git
+auth/users.yaml
+
+# Dados da carteira — nunca subir para o git
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
